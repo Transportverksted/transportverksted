@@ -1,4 +1,4 @@
-/* Kortoversikter, faglige fordypningssammendrag og læringsspørsmål fra opplastede PDF-kilder. */
+/* Kildebaserte faglige sammendrag og læringsspørsmål. */
 window.PRESENTASJONER=[
   {
     "id": "3d",
@@ -99,7 +99,7 @@ window.PRESENTASJONER=[
       {
         "title": "Stereo, parallakse og dybde",
         "pages": "36–48",
-        "body": "To bilder tatt fra forskjellige posisjoner gjør romlig skjæring mulig. Basis B er avstanden mellom kameraposisjonene. For et forenklet, parallelt stereopar er dybden H = fB/p, der p er disparitetens størrelse. Med lik basis og brennvidde gir større avstand mindre disparitet. Relativ orientering og rektifisering ordner bildegeometrien slik at korrespondanser kan søkes langs epipolarlinjer."
+        "body": "To bilder tatt fra forskjellige posisjoner gjør romlig skjæring mulig. Basis B er avstanden mellom kameraposisjonene. For et forenklet, parallelt stereopar er dybden H = fB/p, der p er disparitetens størrelse. Med lik basis og brennvidde gir større avstand mindre disparitet. Relativ orientering og rektifisering ordner bildegeometrien slik at korrespondanser kan søkes langs epipolarlinjer. Merk at ved kjent epipolargeometri er søket allerede begrenset til en epipolarlinje; horisontal rektifisering gjør linjene radjusterte. Uten slik geometrisk informasjon må man normalt søke i et større bildeområde."
       },
       {
         "title": "Fra punktmatching til tett punktsky",
@@ -458,7 +458,7 @@ window.PRESENTASJONER=[
       {
         "title": "Wheel-track: varig deformasjon",
         "pages": "3",
-        "body": "En belastet hjulbevegelse gjentas over en asfaltprøve, og spordybdeutviklingen måles. Forsøket brukes til å sammenligne motstand mot permanent deformasjon under standardiserte betingelser. Det er en massetest, ikke en direkte test av penetrasjon eller steinkornstyrke."
+        "body": "En belastet hjulbevegelse gjentas over en asfaltprøve, og spordybdeutviklingen måles. Forsøket brukes til å sammenligne motstand mot permanent deformasjon under standardiserte betingelser. Det er en massetest, ikke en direkte test av penetrasjon eller steinkornstyrke. Laboratorienotatet (PDF-side 3) beskriver 10 000 passeringer og temperatur 50 °C. Løsningsforslaget fra 2024 (3b) omtaler 20 000 ganger fram og tilbake og 700 kPa ved 50 °C. Hold testbetingelsene knyttet til kilden; ikke bruk disse tallene som universelle krav."
       },
       {
         "title": "Hvordan prøvene skaffes",
@@ -694,7 +694,7 @@ window.PRESENTASJONER=[
       {
         "title": "Modell for spordybde",
         "pages": "2",
-        "body": "Spordybde RD kan beregnes som summen av permanent tøyning i hvert lag multiplisert med lagets tykkelse: RD = Σ(εp,i · hi). For asfalt viser notatet modellen εp/εr = a₁·T^a₂·N^a₃. Her er εp permanent tøyning, εr elastisk tøyning, T temperatur, N ekvivalente akselbelastninger og a₁–a₃ empiriske koeffisienter."
+        "body": "Spordybde RD kan beregnes som summen av permanent tøyning i hvert lag multiplisert med lagets tykkelse: RD = Σ(εp,i · hi). For asfalt viser notatet modellen εp/εr = a₁·T^a₂·N^a₃. Her er εp permanent tøyning, εr elastisk tøyning, T temperatur, N ekvivalente akselbelastninger og a₁–a₃ empiriske koeffisienter. I kursregneoppgavene brukes T i kelvin (°C + 273). Summer ekvivalentfaktorer for hver aksel; multipliser deretter med antall tunge kjøretøy i det aktuelle kjørefeltet og belastningsperioden. Halver ÅDT kun når tallet gjelder begge retninger og lik fordeling forutsettes."
       },
       {
         "title": "Fjerdepotensregelen",
@@ -1402,7 +1402,7 @@ window.PRESENTASJONER=[
       {
         "title": "Tverrprofil og overhøyde",
         "pages": "4–5",
-        "body": "Tverrfall er kjørebanens helning på tvers. På en rett tofeltsveg brukes normalt takfall for vannavrenning. I kurver brukes ensidig overhøyde (e) for å bidra til å motvirke sidekrefter. Endring mellom takfall og overhøyde må skje gradvis. Breddeutvidelse ved små radier gir plass til kjøretøyenes sporing; i notatet fordeles utvidelsen mellom kjørefeltene."
+        "body": "Tverrfall er kjørebanens helning på tvers. På en rett tofeltsveg brukes normalt takfall for vannavrenning. I kurver brukes ensidig overhøyde (e) for å bidra til å motvirke sidekrefter. Endring mellom takfall og overhøyde må skje gradvis. Breddeutvidelse ved små radier gir plass til kjøretøyenes sporing; i notatet fordeles utvidelsen mellom kjørefeltene. I 2026-notatet er vanlig takfall på asfaltert rettstrekning 3 %, og overhøyde opp til 8 %. Bruk e_d = |e_slutt − e_start| ved beregning av nødvendig overgangslengde L₀ = 9,2·V·e_d, der tverrfallene har fortegn og oppgis som desimaltall."
       },
       {
         "title": "Stoppsikt, møtesikt og forbikjøringssikt",
@@ -1751,7 +1751,7 @@ window.PRESENTASJONER=[
       {
         "title": "Vanntransport og kornstørrelse",
         "pages": "6",
-        "body": "Store porer i grove materialer gir lav kapillærtransport. Leire har stort kapillært potensial, men lav hydraulisk permeabilitet. Silt har ofte en ugunstig kombinasjon av god vanntilgang og porer som muliggjør vanntransport til frysefronten. Finstoffinnhold påvirker derfor telefarligheten."
+        "body": "Grove materialer har store porer og lavt kapillært sug, selv om vann kan strømme forholdsvis lett gjennom dem. Leire har stort kapillært potensial, men lav hydraulisk permeabilitet. Silt har ofte en ugunstig kombinasjon av god vanntilgang og porer som muliggjør vanntransport til frysefronten. Finstoffinnhold påvirker derfor telefarligheten."
       },
       {
         "title": "Teleløsning om våren",
@@ -1864,12 +1864,12 @@ window.PRESENTASJONER=[
       {
         "title": "Fasediagram og frysepunkt",
         "pages": "2",
-        "body": "Når salt løses i vann, senkes frysepunktet. Fasediagrammet beskriver sammenhengen mellom temperatur, saltkonsentrasjon og hvilke faser som er til stede. Eutektisk punkt er den laveste temperaturen der løsningen kan være flytende i det aktuelle salt-vann-systemet. Mer salt gir ikke ubegrenset senking av frysepunktet."
+        "body": "Når salt løses i vann, senkes frysepunktet. Fasediagrammet beskriver sammenhengen mellom temperatur, saltkonsentrasjon og hvilke faser som er til stede. Eutektisk punkt er den laveste temperaturen der løsningen kan være flytende i det aktuelle salt-vann-systemet. Mer salt gir ikke ubegrenset senking av frysepunktet. Venstre gren er isdannelseskurven, høyre gren er saltets løselighetskurve. På høyre gren kan fast salt felles ut uten at vannet fryser. I pensum er eutektisk punkt omtrent −21 °C ved 23 masseprosent NaCl; dette er en teoretisk grense, ikke en praktisk garanti for effektiv salting ved denne temperaturen."
       },
       {
         "title": "Vannmengde og nødvendig salt",
         "pages": "2–3",
-        "body": "En dose må vurderes ut fra hvor mye vann som finnes på vegoverflaten, ikke bare lufttemperaturen. Notatet skiller mellom litt fuktig, fuktig, våt, svært våt og rennende vann. Ved mer vann kreves mer oppløst salt for å nå samme konsentrasjon. Fordampning og nedbør kan endre tilstanden etter utlegging."
+        "body": "En dose må vurderes ut fra hvor mye vann som finnes på vegoverflaten, ikke bare lufttemperaturen. Notatet skiller mellom litt fuktig, fuktig, våt, svært våt og rennende vann. Ved mer vann kreves mer oppløst salt for å nå samme konsentrasjon. Fordampning og nedbør kan endre tilstanden etter utlegging. For massefraksjon c gjelder c = m_s/(m_s + m_v). Eksempel: 20 g salt i 200 g vann gir 9,09 masseprosent. Hvis ønsket konsentrasjon er kjent, blir m_s = c·m_v/(1−c), med c som desimaltall."
       },
       {
         "title": "Saltkonsentrering under frysing",
@@ -2341,7 +2341,7 @@ window.PRESENTASJONER=[
       {
         "title": "Eksponering, ulykkesrisiko og skaderisiko",
         "pages": "11–12",
-        "body": "Et ulykkestall må ses i forhold til hvor mye transport som utføres. Risiko kan uttrykkes som antall ulykker per eksponeringsenhet, eksempelvis kjøretøykilometer. Skaderisiko i en ulykke er sannsynlighet for å bli skadet gitt at man er involvert. Fart, kjøretøy, alder og beskyttelsesutstyr påvirker skadegraden. Ikke bruk ulykkestall og risiko som om de betyr det samme."
+        "body": "Et ulykkestall må ses i forhold til hvor mye transport som utføres. I pensumnotatet kan ulykkesrisiko/systemrisiko uttrykkes som antall ulykker eller skadde per eksponeringsenhet, eksempelvis kjøretøykilometer. Skaderisiko i en ulykke er sannsynlighet for å bli skadet gitt at man er involvert. Fart, kjøretøy, alder og beskyttelsesutstyr påvirker skadegraden. Ikke bruk ulykkestall og risiko som om de betyr det samme."
       },
       {
         "title": "Årsakssammenheng og undersøkelseskvalitet",
