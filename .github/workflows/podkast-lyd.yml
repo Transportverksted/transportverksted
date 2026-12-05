@@ -1,0 +1,31 @@
+name: Generer podkastlyd (Finn)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: podcast-audio-generation
+  cancel-in-progress: false
+jobs:
+  generate:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generate MP3 episodes
+        env:
+          AZURE_SPEECH_KEY: ${{ secrets.AZURE_SPEECH_KEY }}
+          AZURE_SPEECH_REGION: ${{ secrets.AZURE_SPEECH_REGION }}
+        run: python3 scripts/generate_podcast_audio.py
+      - name: Commit generated audio only
+        run: |
+          git config user.name "Transportverksted audio"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add podkast-audio/
+          if git diff --cached --quiet; then
+            echo "Audio already present"
+          else
+            git commit -m "Publiser norsk FinnNeural podkastlyd"
+            git push
+          fi
